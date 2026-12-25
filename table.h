@@ -28,6 +28,8 @@
 #include <stdlib.h>
 #include <string.h>
 
+#define TABLE_H_VERSION "0.1.0"
+
 /* ---------------------------------------------------------------- types */
 
 typedef enum {
