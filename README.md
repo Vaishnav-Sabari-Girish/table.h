@@ -45,3 +45,4 @@ Then build and run the examples
 `table.h` is being used in the following projects
 
 1. [Zephyr-Experiment](https://codeberg.org/Vaishnav-Sabari-Girish/Zephyr-Experiment)
+2. [The packages I maintain](https://codeberg.org/Vaishnav-Sabari-Girish/packaging)
